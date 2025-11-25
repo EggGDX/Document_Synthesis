@@ -4,13 +4,13 @@
 ## 项目简介
 📢基于图像校正模型模拟真实文档图像的扭曲位移场，几何增强文档图像，旨在提供更好的真实合成文档数据，并实现矩形框、关键点、ocr文本等label生成。
 <p align="center">
-    <img src="./datasets/temp/1.png" alt="示例图片" width="400"/>
+    <img src="./datasets/temp/1.png" alt="示例图片" width="600"/>
 </p>
 <p align="center">
-    <img src="./datasets/temp/2.jpg" alt="示例图片" width="400"/>
+    <img src="./datasets/temp/2.png" alt="示例图片" width="600"/>
 </p>
 <p align="center">
-    <img src="./datasets/temp/3.jpg" alt="示例图片" width="400"/>
+    <img src="./datasets/temp/3.png" alt="示例图片" width="600"/>
 </p>
 
 
